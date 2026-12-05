@@ -6,6 +6,22 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://www.python.org/" title="Python"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/python/python-original.svg" width="38" height="38" alt="Python" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://isocpp.org/" title="C++"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/cplusplus/cplusplus-original.svg" width="38" height="38" alt="C++" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.mathworks.com/products/matlab.html" title="MATLAB"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/matlab/matlab-original.svg" width="38" height="38" alt="MATLAB" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://pytorch.org/" title="PyTorch"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/pytorch/pytorch-original.svg" width="38" height="38" alt="PyTorch" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://docs.jax.dev/en/latest/" title="JAX"><img src="https://raw.githubusercontent.com/jax-ml/jax/ebf7c1b6127d6df3a64a4d969297ca70e126a341/images/jax_logo.svg" width="59" height="34" alt="JAX" /></a>
+</p>
+
+## Research
+
+I develop super-resolution ultrasound methods to study blood flow at scales finer than the diffraction limit. I use physics-based simulations of nonlinear microbubble echoes to train a deep learning model that separates overlapping echoes across raw ultrasound channels. Differentiable beamforming turns those signals into images for localizing the bubbles, a step toward mapping blood-flow velocities in finer detail.
+
 ## Contributions
 
 <p align="center">
