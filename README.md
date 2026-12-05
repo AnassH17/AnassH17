@@ -18,6 +18,10 @@
   <a href="https://docs.jax.dev/en/latest/" title="JAX"><img src="https://raw.githubusercontent.com/jax-ml/jax/ebf7c1b6127d6df3a64a4d969297ca70e126a341/images/jax_logo.svg" width="59" height="34" alt="JAX" /></a>
 </p>
 
+## Research
+
+I develop super-resolution ultrasound methods to map blood flow in tiny vessels. Diffraction limits conventional ultrasound to details roughly the size of an acoustic wavelength. To resolve finer structures, I combine realistic simulations of microbubble echoes with physics-based deep learning and differentiable beamforming to localize microbubbles from raw ultrasound signals.
+
 ## Contributions
 
 <p align="center">
