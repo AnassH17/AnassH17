@@ -29,6 +29,10 @@ I develop super-resolution ultrasound methods to study blood flow at scales fine
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anass-hameddine-bb4895198/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/linkedin/linkedin-original.svg" width="22" height="22" alt="" /> LinkedIn</a>
+  &nbsp;&nbsp;
+  <a href="https://www.researchgate.net/profile/Anass-Hameddine?ev=prf_overview"><img src="https://cdn.simpleicons.org/researchgate/008575" width="22" height="22" alt="" /> ResearchGate</a>
+  &nbsp;&nbsp;
+  <a href="https://scholar.google.com/citations?user=qmSFfRgAAAAJ&amp;hl=en"><img src="https://cdn.simpleicons.org/googlescholar/3867C4" width="22" height="22" alt="" /> Google&nbsp;Scholar</a>
 </p>
 
 ## Contributions
