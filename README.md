@@ -20,7 +20,7 @@
 
 ## Research
 
-I develop super-resolution ultrasound methods to map blood flow in tiny vessels. Diffraction limits conventional ultrasound to details roughly the size of an acoustic wavelength. To resolve finer structures, I combine realistic simulations of microbubble echoes with physics-based deep learning and differentiable beamforming to localize microbubbles from raw ultrasound signals.
+I develop super-resolution ultrasound methods to study blood flow at scales finer than the diffraction limit. I use physics-based simulations of nonlinear microbubble echoes to train a deep learning model that separates overlapping echoes across raw ultrasound channels. Differentiable beamforming turns those signals into images for localizing the bubbles, a step toward mapping blood-flow velocities in finer detail.
 
 ## Contributions
 
