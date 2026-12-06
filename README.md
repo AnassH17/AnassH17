@@ -8,8 +8,9 @@
 
 ## Skills
 
-- **Scientific computing** · Numerical simulation, signal processing, and inverse problems
-- **Imaging and machine learning** · Ultrasound reconstruction, differentiable beamforming, and physics-based deep learning
+- **Scientific computing :** · Numerical simulation, signal/image processing, inverse problems
+- **machine learning :** differentiable operators, geometric deep learning, scientific machine learning 
+- **Medical Imaging :** medical image reconstruction, raw data analysis, medical physics 
 
 <p align="center">
   <a href="https://www.python.org/" title="Python"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/python/python-original.svg" width="38" height="38" alt="Python" /></a>
