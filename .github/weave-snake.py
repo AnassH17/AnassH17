@@ -27,8 +27,8 @@ def weave(left, top, columns, step):
     return route, length
 
 
-def rewrite_grid(path, blue, head_blue):
-    source = ET.parse(path).getroot()
+def rewrite_grid(source_path, output_path, blue, head_blue):
+    source = ET.parse(source_path).getroot()
     tag = f"{{{SVG_NS}}}"
     css = source.findtext(f"{tag}style", "")
     palette = dict(re.findall(r"(--c\w+)\s*:\s*([^;}]+)", css))
@@ -80,10 +80,11 @@ def rewrite_grid(path, blue, head_blue):
         })
 
     ET.indent(svg)
-    ET.ElementTree(svg).write(path, encoding="utf-8")
+    ET.ElementTree(svg).write(output_path, encoding="utf-8")
 
 
 if __name__ == "__main__":
-    output = Path(sys.argv[1])
-    rewrite_grid(output / "github-snake.svg", "#2563eb", "#1e40af")
-    rewrite_grid(output / "github-snake-dark.svg", "#4493f8", "#a5d6ff")
+    source, output = map(Path, sys.argv[1:])
+    output.mkdir(parents=True, exist_ok=True)
+    rewrite_grid(source / "github-snake.svg", output / "github-snake.svg", "#2563eb", "#1e40af")
+    rewrite_grid(source / "github-snake-dark.svg", output / "github-snake-dark.svg", "#4493f8", "#a5d6ff")
