@@ -26,13 +26,15 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           # Define the output files and their configurations
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-            dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
+            generated-snake/github-snake.svg
+            generated-snake/github-snake-dark.svg?palette=github-dark
+            generated-snake/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Draw blue snakes between contribution squares
-        run: python3 .github/weave-snake.py dist
+      - name: Prepare snake files for publishing
+        run: |
+          python3 .github/weave-snake.py generated-snake dist
+          cp generated-snake/ocean.gif dist/ocean.gif
       # Step 3: Deploy the generated files to the 'output' branch
       - name: Deploy to Output Branch
         uses: peaceiris/actions-gh-pages@v3
