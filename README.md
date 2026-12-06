@@ -26,7 +26,7 @@
 
 ## Research
 
-I develop super-resolution ultrasound methods to study blood flow at scales finer than the diffraction limit. I use physics-based simulations of nonlinear microbubble echoes to train a deep learning model that separates overlapping echoes across raw ultrasound channels. Differentiable beamforming turns those signals into images for localizing the bubbles, a step toward mapping blood-flow velocities in finer detail.
+I develop super-resolution ultrasound methods to study blood flow at scales finer than the diffraction limit. I use physics-based simulations of nonlinear mono-disperse microbubble (MB) echoes to train a deep learning model that separates overlapping echoes across raw ultrasound channels.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/anass-hameddine-bb4895198/"><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/linkedin/linkedin-original.svg" width="22" height="22" alt="" /> LinkedIn</a>
