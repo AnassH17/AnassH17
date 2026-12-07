@@ -365,6 +365,7 @@
   <rect x="819" y="83" width="10" height="10" rx="2" fill="#40c463" />
   <rect x="819" y="99" width="10" height="10" rx="2" fill="#30a14e" />
   <rect x="835" y="3" width="10" height="10" rx="2" fill="#216e39" />
+  <rect x="835" y="19" width="10" height="10" rx="2" fill="#30a14e" />
   <style>
       .snake {
         stroke-dashoffset: var(--start);
