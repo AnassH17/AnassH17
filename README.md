@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./.github/welcome-imaging-dark.webp" />
     <source media="(prefers-color-scheme: light)" srcset="./.github/welcome-imaging.webp" />
-    <img src="./.github/welcome-imaging.webp" width="400" alt="Three stacked animations reconstruct ‘Hi! I'm Anass’ at the same time from wave echoes, MRI k-space, and idealized CT/PET sinograms." />
+    <img src="./.github/welcome-imaging.webp" width="700" alt="Three stacked animations reconstruct ‘Hi! I'm Anass’ at the same time from wave echoes, MRI k-space, and idealized CT/PET sinograms." />
   </picture>
 </p>
 
