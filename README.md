@@ -38,16 +38,13 @@ I develop super-resolution ultrasound methods to study blood flow at scales fine
 
 ## Contributions
 
-
-## Contributions
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)"
       srcset="https://raw.githubusercontent.com/AnassH17/AnassH17/wave-output/contribution-wave-dark.webp" />
     <source media="(prefers-color-scheme: light)"
       srcset="https://raw.githubusercontent.com/AnassH17/AnassH17/wave-output/contribution-wave-light.webp" />
-    <img alt="Acoustic wave scattering"
+    <img alt="Animated acoustic waves scattering from the squares on my GitHub contribution graph"
       src="https://raw.githubusercontent.com/AnassH17/AnassH17/wave-output/contribution-wave-light.webp"
       width="800" />
   </picture>

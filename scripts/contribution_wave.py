@@ -103,12 +103,13 @@ def base_image(width,cells,theme):
     return np.asarray(im,dtype=np.float32)
 
 
-def render(weeks,out,preview=False):
+def render(weeks,out):
     if not weeks or not any(weeks):
         raise ValueError('Empty contribution calendar')
     out.mkdir(parents=True,exist_ok=True)
     width,cells,xx,echoes=prepare(weeks)
     bases={name:base_image(width,cells,t) for name,t in THEMES.items()}
+    colors = {name: (rgb(theme['pos']), rgb(theme['neg'])) for name, theme in THEMES.items()}
     frames={name:[] for name in THEMES}
     start=-4*SIGMA
     # Let the final scatterer ring down before the loop starts again.
@@ -126,3 +127,39 @@ def render(weeks,out,preview=False):
                 gate=np.clip((distance+3*SIGMA)/(2*SIGMA),0,1)
                 field[sl]+=gate*a*pulse(distance-r)
         # Signed pressure -> cyan/blue for compression, violet for rarefaction.
+        pressure = np.asarray(
+            Image.fromarray(field).resize((width, HEIGHT), Image.Resampling.BILINEAR)
+        )[..., None]
+        opacity = np.clip(np.abs(pressure), 0, 1) * 0.8
+        for name, (positive, negative) in colors.items():
+            color = np.where(pressure >= 0, positive, negative)
+            base = bases[name]
+            pixels = np.rint(base + opacity * (color - base)).astype(np.uint8)
+            frames[name].append(Image.fromarray(pixels))
+
+    for name, theme_frames in frames.items():
+        path = out / f'contribution-wave-{name}.webp'
+        theme_frames[0].save(
+            path,
+            save_all=True,
+            append_images=theme_frames[1:],
+            duration=FRAME_MS,
+            loop=0,
+            quality=85,
+        )
+        print(f'Wrote {path}')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument('--user', help='GitHub username to fetch contributions for')
+    source.add_argument('--demo', action='store_true', help='Render a synthetic calendar')
+    parser.add_argument('--out', required=True, type=Path, help='Directory for both WebP files')
+    args = parser.parse_args()
+    weeks = demo_calendar() if args.demo else fetch_calendar(args.user)
+    render(weeks, args.out)
+
+
+if __name__ == '__main__':
+    main()

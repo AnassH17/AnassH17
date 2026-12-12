@@ -7,7 +7,7 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/scripts/contribution_wave.py'
+      - 'scripts/contribution_wave.py'
       - '.github/workflows/contribution-wave.yml'
 
 permissions:
@@ -32,20 +32,22 @@ jobs:
       - name: Fetch contribution data and render both themes
         env:
           GITHUB_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN || github.token }}
-        run: python .github/scripts/contribution_wave.py --user AnassH17 --out "$RUNNER_TEMP/wave-assets"
+        run: python scripts/contribution_wave.py --user "$GITHUB_REPOSITORY_OWNER" --out "$RUNNER_TEMP/wave-assets"
       - name: Publish to wave-output branch
         shell: bash
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if git ls-remote --exit-code --heads origin wave-output >/dev/null; then
+          wave_ref=$(git ls-remote --heads origin refs/heads/wave-output)
+          if [[ -n "$wave_ref" ]]; then
             git fetch origin refs/heads/wave-output:refs/remotes/origin/wave-output
             git switch --track origin/wave-output
           else
             git switch --orphan wave-output
           fi
-          cp "$RUNNER_TEMP/wave-assets/"*.webp .
+          cp "$RUNNER_TEMP/wave-assets/contribution-wave-light.webp" \
+             "$RUNNER_TEMP/wave-assets/contribution-wave-dark.webp" .
           git add contribution-wave-light.webp contribution-wave-dark.webp
           if git diff --cached --quiet; then
             echo 'No changes to publish.'
