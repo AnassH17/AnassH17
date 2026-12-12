@@ -1,0 +1,55 @@
+name: Acoustic contribution wave
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/contribution_wave.py'
+      - '.github/workflows/contribution-wave.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: acoustic-contribution-wave
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer dependencies
+        run: python -m pip install numpy==2.2.6 Pillow==11.3.0
+      - name: Fetch contribution data and render both themes
+        env:
+          GITHUB_TOKEN: ${{ secrets.CONTRIBUTIONS_TOKEN || github.token }}
+        run: python .github/scripts/contribution_wave.py --user AnassH17 --out "$RUNNER_TEMP/wave-assets"
+      - name: Publish to wave-output branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin wave-output >/dev/null; then
+            git fetch origin refs/heads/wave-output:refs/remotes/origin/wave-output
+            git switch --track origin/wave-output
+          else
+            git switch --orphan wave-output
+          fi
+          cp "$RUNNER_TEMP/wave-assets/"*.webp .
+          git add contribution-wave-light.webp contribution-wave-dark.webp
+          if git diff --cached --quiet; then
+            echo 'No changes to publish.'
+          else
+            git commit -m 'Update acoustic contribution wave'
+            git push origin HEAD:wave-output
+          fi
