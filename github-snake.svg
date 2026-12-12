@@ -215,7 +215,7 @@
   <rect x="483" y="35" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="483" y="51" width="10" height="10" rx="2" fill="#ebedf0" />
   <rect x="483" y="67" width="10" height="10" rx="2" fill="#9be9a8" />
-  <rect x="483" y="83" width="10" height="10" rx="2" fill="#216e39" />
+  <rect x="483" y="83" width="10" height="10" rx="2" fill="#30a14e" />
   <rect x="483" y="99" width="10" height="10" rx="2" fill="#ebedf0" />
   <rect x="499" y="3" width="10" height="10" rx="2" fill="#ebedf0" />
   <rect x="499" y="19" width="10" height="10" rx="2" fill="#ebedf0" />
@@ -309,9 +309,9 @@
   <rect x="691" y="83" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="691" y="99" width="10" height="10" rx="2" fill="#40c463" />
   <rect x="707" y="3" width="10" height="10" rx="2" fill="#9be9a8" />
-  <rect x="707" y="19" width="10" height="10" rx="2" fill="#40c463" />
+  <rect x="707" y="19" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="707" y="35" width="10" height="10" rx="2" fill="#9be9a8" />
-  <rect x="707" y="51" width="10" height="10" rx="2" fill="#40c463" />
+  <rect x="707" y="51" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="707" y="67" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="707" y="83" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="707" y="99" width="10" height="10" rx="2" fill="#9be9a8" />
@@ -360,16 +360,16 @@
   <rect x="819" y="3" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="819" y="19" width="10" height="10" rx="2" fill="#40c463" />
   <rect x="819" y="35" width="10" height="10" rx="2" fill="#40c463" />
-  <rect x="819" y="51" width="10" height="10" rx="2" fill="#216e39" />
+  <rect x="819" y="51" width="10" height="10" rx="2" fill="#30a14e" />
   <rect x="819" y="67" width="10" height="10" rx="2" fill="#40c463" />
   <rect x="819" y="83" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="819" y="99" width="10" height="10" rx="2" fill="#40c463" />
   <rect x="835" y="3" width="10" height="10" rx="2" fill="#216e39" />
-  <rect x="835" y="19" width="10" height="10" rx="2" fill="#40c463" />
+  <rect x="835" y="19" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="835" y="35" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="835" y="51" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="835" y="67" width="10" height="10" rx="2" fill="#9be9a8" />
-  <rect x="835" y="83" width="10" height="10" rx="2" fill="#216e39" />
+  <rect x="835" y="83" width="10" height="10" rx="2" fill="#30a14e" />
   <rect x="835" y="99" width="10" height="10" rx="2" fill="#216e39" />
   <style>
       .snake {
