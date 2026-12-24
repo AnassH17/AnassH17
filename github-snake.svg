@@ -290,7 +290,7 @@
   <rect x="659" y="3" width="10" height="10" rx="2" fill="#ebedf0" />
   <rect x="659" y="19" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="659" y="35" width="10" height="10" rx="2" fill="#9be9a8" />
-  <rect x="659" y="51" width="10" height="10" rx="2" fill="#ebedf0" />
+  <rect x="659" y="51" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="659" y="67" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="659" y="83" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="659" y="99" width="10" height="10" rx="2" fill="#40c463" />
@@ -345,7 +345,7 @@
   <rect x="771" y="99" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="787" y="3" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="787" y="19" width="10" height="10" rx="2" fill="#9be9a8" />
-  <rect x="787" y="35" width="10" height="10" rx="2" fill="#9be9a8" />
+  <rect x="787" y="35" width="10" height="10" rx="2" fill="#30a14e" />
   <rect x="787" y="51" width="10" height="10" rx="2" fill="#30a14e" />
   <rect x="787" y="67" width="10" height="10" rx="2" fill="#40c463" />
   <rect x="787" y="83" width="10" height="10" rx="2" fill="#9be9a8" />
@@ -366,8 +366,9 @@
   <rect x="819" y="99" width="10" height="10" rx="2" fill="#ebedf0" />
   <rect x="835" y="3" width="10" height="10" rx="2" fill="#ebedf0" />
   <rect x="835" y="19" width="10" height="10" rx="2" fill="#ebedf0" />
-  <rect x="835" y="35" width="10" height="10" rx="2" fill="#ebedf0" />
+  <rect x="835" y="35" width="10" height="10" rx="2" fill="#9be9a8" />
   <rect x="835" y="51" width="10" height="10" rx="2" fill="#ebedf0" />
+  <rect x="835" y="67" width="10" height="10" rx="2" fill="#ebedf0" />
   <style>
       .snake {
         stroke-dashoffset: var(--start);
